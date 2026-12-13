@@ -17,7 +17,13 @@
   "openclaw": {
     "extensions": [
       "./index.mjs"
-    ]
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.10"
+    },
+    "build": {
+      "openclawVersion": "2026.12.10"
+    }
   },
   "homepage": "https://apirefill.com/openclaw",
   "repository": {
