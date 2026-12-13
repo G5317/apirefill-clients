@@ -1,6 +1,6 @@
 # APIRefill for OpenCode, Pi and OpenClaw
 
-[Compare the cost of a workload](https://apirefill.com/calculator) or [estimate a saved session offline](https://apirefill.com/doctor). Both work without an account. [New accounts](https://apirefill.com/signup) start at USD 0. Prepaid credit starts at USD 5. Purchases are available in the [EU VAT area](https://apirefill.com/offer#countries). Outside Germany you must buy for personal use and live in your billing country. No subscription or automatic top-ups. Check [current prices and purchase terms](https://apirefill.com/offer) before adding credit.
+[Compare the cost of a workload](https://apirefill.com/calculator) or [estimate a saved session offline](https://apirefill.com/doctor). Both work without an account. [New accounts](https://apirefill.com/signup) start at USD 0. Prepaid credit starts at USD 5. You can buy credit in the EU VAT area, Australia, Switzerland, all 50 US states and Washington, DC, and [10 Canadian provinces and territories](https://apirefill.com/offer#countries). Outside Germany you must buy for personal use and live in your billing country. No subscription or automatic top-ups. Check [current prices and purchase terms](https://apirefill.com/offer) before adding credit.
 
 | Tool | Start here | What you can check without paying |
 | --- | --- | --- |

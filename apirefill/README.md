@@ -1,6 +1,6 @@
 # APIRefill Doctor and OpenCode setup · preview
 
-This preview runs on Node.js 22 or newer. It includes a local cost estimate, project setup and the browser sign-in plugin from [APIRefill](https://apirefill.com/docs#opencode). Download the archive directly from [APIRefill](https://apirefill.com/doctor). You can [compare costs without downloading](https://apirefill.com/calculator) or [create an account](https://apirefill.com/signup). New accounts start at USD 0. Prepaid credit starts at USD 5. Purchases are available in the [EU VAT area](https://apirefill.com/offer#countries). Outside Germany you must buy for personal use and live in your billing country. [Prices and terms](https://apirefill.com/offer).
+This preview runs on Node.js 22 or newer. It includes a local cost estimate, project setup and the browser sign-in plugin from [APIRefill](https://apirefill.com/docs#opencode). Download the archive directly from [APIRefill](https://apirefill.com/doctor). You can [compare costs without downloading](https://apirefill.com/calculator) or [create an account](https://apirefill.com/signup). New accounts start at USD 0. Prepaid credit starts at USD 5. You can buy credit in the EU VAT area, Australia, Switzerland, all 50 US states and Washington, DC, and [10 Canadian provinces and territories](https://apirefill.com/offer#countries). Outside Germany you must buy for personal use and live in your billing country. [Prices and terms](https://apirefill.com/offer).
 
 ## From the downloaded archive
 
