@@ -1,5 +1,9 @@
 # APIRefill for OpenCode, Pi and OpenClaw
 
+APIRefill is a prepaid AI API gateway for developers. Connect OpenCode v2 with browser sign-in, or use the OpenAI Python SDK with a separate key. [Measure a complete OpenCode bug fix](https://apirefill.com/opencode/cost) with a downloadable project and five local tests. See [model prices and endpoint limits](https://apirefill.com/models), [Codex setup](https://apirefill.com/codex) and [Claude Code setup](https://apirefill.com/claude-code).
+
+The published Doctor preview.4 still displays an outdated Germany-only message. Check the [current purchase regions](https://apirefill.com/offer#countries) before adding credit.
+
 [Compare the cost of a workload](https://apirefill.com/calculator) or [estimate a saved session offline](https://apirefill.com/doctor). Both work without an account. [New accounts](https://apirefill.com/signup) start at USD 0. Prepaid credit starts at USD 5. You can buy credit in the EU VAT area, Australia, Switzerland, all 50 US states and Washington, DC, and [10 Canadian provinces and territories](https://apirefill.com/offer#countries). Outside Germany you must buy for personal use and live in your billing country. No subscription or automatic top-ups. Check [current prices and purchase terms](https://apirefill.com/offer) before adding credit.
 
 | Tool | Start here | What you can check without paying |
