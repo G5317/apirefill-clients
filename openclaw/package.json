@@ -1,0 +1,37 @@
+{
+  "name": "apirefill-openclaw",
+  "version": "0.1.0-preview.2",
+  "license": "UNLICENSED",
+  "description": "APIRefill browser sign-in and prepaid chat for OpenClaw",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "device.mjs",
+    "model.mjs",
+    "openclaw.plugin.json"
+  ],
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.mjs"
+    ]
+  },
+  "homepage": "https://apirefill.com/openclaw",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/G5317/apirefill-clients.git",
+    "directory": "openclaw"
+  },
+  "bugs": {
+    "url": "https://github.com/G5317/apirefill-clients/issues"
+  },
+  "keywords": [
+    "openclaw",
+    "apirefill",
+    "prepaid",
+    "openai-compatible"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "apirefill-pi",
+  "version": "0.1.0-preview.2",
+  "license": "UNLICENSED",
+  "description": "APIRefill browser sign-in and prepaid chat for Pi",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "device.mjs",
+    "model.mjs"
+  ],
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "apirefill",
+    "prepaid",
+    "openai-compatible"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.mjs"
+    ]
+  },
+  "dependencies": {
+    "@earendil-works/pi-ai": "1.0.4"
+  },
+  "homepage": "https://apirefill.com/pi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/G5317/apirefill-clients.git",
+    "directory": "pi"
+  },
+  "bugs": {
+    "url": "https://github.com/G5317/apirefill-clients/issues"
+  }
+}

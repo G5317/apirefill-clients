@@ -1,0 +1,44 @@
+{
+  "name": "apirefill",
+  "version": "0.1.0-preview.4",
+  "description": "Offline usage estimates and browser sign-in for OpenCode v2",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "apirefill": "./cli.mjs"
+  },
+  "exports": {
+    ".": "./plugin.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "doctor.mjs",
+    "usage.mjs",
+    "connect.mjs",
+    "project.mjs",
+    "plugin.mjs",
+    "rates.json",
+    "README.md"
+  ],
+  "homepage": "https://apirefill.com/opencode",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/G5317/apirefill-clients.git",
+    "directory": "apirefill"
+  },
+  "bugs": {
+    "url": "https://github.com/G5317/apirefill-clients/issues"
+  },
+  "keywords": [
+    "apirefill",
+    "prepaid",
+    "openai-compatible",
+    "opencode",
+    "opencode-plugin",
+    "pi",
+    "openclaw"
+  ]
+}
