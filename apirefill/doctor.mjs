@@ -41,7 +41,8 @@ export function estimate(model, input, output) {
 export function report(args, env = process.env) {
   const lines = ['APIRefill Doctor · offline · rates as of ' + asOf,
     'Found on disk (versions and compatibility unverified): ' + (discover(env).join(', ') || 'none'),
-    'Browser sign-in tested with OpenCode 2.5.1. Paid pilot: German billing addresses only.'];
+    'Browser sign-in requires OpenCode v2 (tested with 2.5.1). Check your version with opencode --version.',
+    'Prepaid credit starts at USD 5. Outside Germany, personal use only. Check billing eligibility: https://apirefill.com/offer#countries'];
   if (args.models) lines.push('Models: ' + Object.keys(rates).join(', '));
   if (args.input !== undefined || args.output !== undefined || args.model !== undefined) {
     if (args.input === undefined || args.output === undefined) throw Error('Include both --input and --output.');
