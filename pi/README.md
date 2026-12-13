@@ -8,7 +8,7 @@ Use browser sign-in to connect Pi to your prepaid APIRefill account. This previe
 2. In the package directory run `npm install --ignore-scripts --no-audit --no-fund`, then `pi --extension ./index.mjs`.
 3. Type `/login` and select APIRefill. Confirm the code in the browser within five minutes. Load the extension again when restarting Pi.
 
-[Compare costs](https://apirefill.com/calculator) or [create an account](https://apirefill.com/signup) without a card. Prepaid credit starts at USD 5 for German billing addresses. [Prices and terms](https://apirefill.com/offer).
+[Compare costs](https://apirefill.com/calculator) or [create an account](https://apirefill.com/signup) without a card. New accounts start at USD 0. Prepaid credit starts at USD 5. Purchases are available in the [EU VAT area](https://apirefill.com/offer#countries). Outside Germany you must buy for personal use and live in your billing country. [Prices and terms](https://apirefill.com/offer).
 
 Approve only a code you started for this tool. Each key can spend your balance. Never share login codes or include them in issues. [Revoke the key](https://apirefill.com/chat#api-keys) to disconnect, even after local sign-out.
 
