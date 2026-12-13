@@ -8,6 +8,22 @@
 | Pi 1.0.4 | [Provider preview](https://apirefill.com/pi) | Load the extension and choose APIRefill from `/login` |
 | OpenClaw 2026.12.10 | [Provider preview](https://apirefill.com/openclaw) | Inspect the plugin and sign in through the browser |
 
+## Install from ClawHub
+
+[APIRefill on ClawHub](https://clawhub.ai/g5317/plugins/apirefill-openclaw) is a community plugin. Review the [published source](https://github.com/G5317/apirefill-clients/tree/2e6149cea1f7337daaaa7e27396deb7367515af0/openclaw) and requested capabilities before approving installation.
+
+```sh
+openclaw plugins install clawhub:apirefill-openclaw@0.1.0-preview.2
+openclaw plugins inspect apirefill --json
+openclaw models auth login --provider apirefill --method browser
+```
+
+OpenClaw 2026.12.10 loaded the provider in our test and reported `provenance-invalid` for the community install. It could not verify the plugin as an official release. Review the files and the [ClawHub scan report](https://clawhub.ai/g5317/plugins/apirefill-openclaw/security-audit?version=0.1.0-preview.2) before use. The SHA-256 of the downloaded archive matched the submitted file.
+
+```text
+25ceb2537d0934756a448b7aa212d62fc3551d5a9306f39814b5b462c15ea697
+```
+
 ## Try a cost estimate
 
 Use Node.js 22 or newer and the [Doctor download](https://apirefill.com/doctor). Extract it into an empty folder and run this command from the extracted `package` directory.
