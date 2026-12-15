@@ -12,6 +12,16 @@ The published Doctor preview.4 still displays an outdated Germany-only message. 
 | Pi 1.0.4 | [Provider preview](https://apirefill.com/pi) | Load the extension and choose APIRefill from `/login` |
 | OpenClaw 2026.12.10 | [Provider preview](https://apirefill.com/openclaw) | Inspect the plugin and sign in through the browser |
 
+## Compare a task before switching providers
+
+For a project with ten requests of 10,000 input and 1,000 output tokens each, budget for 100,000 input and 10,000 output tokens. A tool call can add another request. Include its result in the next input count.
+
+1. [Count a sample prompt locally](https://apirefill.com/token-counter) or use token counts from a past receipt. Keep private source code and credentials out of examples.
+2. [Compare OpenRouter and APIRefill by model](https://apirefill.com/openrouter-alternative) for a fixed workload, or [enter your own monthly usage](https://apirefill.com/cheapest-ai-api). Check the model revision and endpoint before comparing prices.
+3. Check how many requests fit in $5 on the [MiniMax M4](https://apirefill.com/models/minimax-m4) or [GPT-6.2 Sol](https://apirefill.com/models/gpt-6.2-sol) page. Count cache reads only when confirmed on a receipt.
+
+These checks do not call a model. Running a model request uses prepaid credit.
+
 ## Estimate costs and set up OpenCode
 
 Run [APIRefill Doctor](https://www.npmjs.com/package/apirefill) with Node.js 22 or newer. The first command estimates one request using the included rates. The second previews the files for a text-only OpenCode setup in your current project.
